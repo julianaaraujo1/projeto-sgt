@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Tarefas</title>
+  <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+  <header>
+    <h1>Gerenciamento de Tarefas</h1>
+    <div class="menu">
+      <ul>
+        <li><a href="#">Minhas Tarefas</a></li>
+        <li><a href="#">Relatórios</a></li>
+        <li><a href="#">Perfil</a></li>
+        <li><a href="#">Início</a></li>
+        <li><a href="login.html">Sair</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="tarefas">
+      <h2>Minhas Tarefas</h2>
+      <button class="btn-add" onclick="location.href='nvtarefa.html'">+ Nova Tarefa</button>
+
+      <ul class="lista-tarefas">
+        <li>
+          <div class="conteudo">
+            <span class="titulo">Estudar HTML e CSS</span>
+            <span class="data">📅 28/09/2025 ⏰ 14:00</span>
+            <span class="categoria">Categoria: Acadêmico</span>
+            <span class="prioridade alta">Prioridade Alta</span>
+            <span class="status pendente">Status: Pendente</span>
+          </div>
+          <div class="acoes">
+            <button>Concluir</button>
+            <button>Editar</button>
+            <button>Excluir</button>
+          </div>
+        </li>
+
+        <li>
+          <div class="conteudo">
+            <span class="titulo">Preparar apresentação do projeto</span>
+            <span class="data">📅 30/09/2025 ⏰ 09:30</span>
+            <span class="categoria">Categoria: Profissional</span>
+            <span class="prioridade media">Prioridade Média</span>
+            <span class="status andamento">Status: Em Andamento</span>
+          </div>
+          <div class="acoes">
+            <button>Concluir</button>
+            <button>Editar</button>
+            <button>Excluir</button>
+          </div>
+        </li>
+
+        <li>
+          <div class="conteudo">
+            <span class="titulo">Enviar relatório semanal</span>
+            <span class="data">📅 01/10/2025 ⏰ 16:00</span>
+            <span class="categoria">Categoria: Trabalho</span>
+            <span class="prioridade baixa">Prioridade Baixa</span>
+            <span class="status concluida">Status: Concluída</span>
+          </div>
+          <div class="acoes">
+            <button>Concluir</button>
+            <button>Editar</button>
+            <button>Excluir</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Sistema de Gerenciamento de Tarefas</p>
+  </footer>
+</body>
+</html>
+

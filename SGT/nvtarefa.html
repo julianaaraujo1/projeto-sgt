@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nova Tarefa</title>
+  <link rel="stylesheet" href="nvtarefa.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Adicionar Nova Tarefa</h2>
+
+    <form>
+      <label for="titulo">Título da Tarefa:</label>
+      <input type="text" id="titulo" name="titulo" placeholder="Ex: Estudar HTML e CSS" required>
+
+      <label for="descricao">Descrição:</label>
+      <textarea id="descricao" name="descricao" rows="4" placeholder="Detalhes da tarefa..."></textarea>
+
+      <label for="data">Data de Entrega:</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="prioridade">Prioridade:</label>
+      <select id="prioridade" name="prioridade" required>
+        <option value="">Selecione</option>
+        <option value="alta">Prioridade Alta</option>
+        <option value="media">Prioridade Média</option>
+        <option value="baixa">Prioridade Baixa</option>
+      </select>
+
+      <label for="categoria">Categoria:</label>
+      <select id="categoria" name="categoria" required>
+        <option value="">Selecione</option>
+        <option value="pessoal">Pessoal</option>
+        <option value="academico">Acadêmico</option>
+        <option value="profissional">Profissional</option>
+      </select>
+
+      <label for="status">Status:</label>
+      <select id="status" name="status" required>
+        <option value="">Selecione</option>
+        <option value="pendente">Pendente</option>
+        <option value="andamento">Em Andamento</option>
+        <option value="concluida">Concluída</option>
+      </select>
+
+      <button type="submit">Salvar Tarefa</button>
+      <p class="link"><a href="pagina.html">Voltar ao Painel</a></p>
+    </form>
+  </div>
+</body>
+</html>
+
